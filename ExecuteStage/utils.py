@@ -496,7 +496,7 @@ def write_to_json(file_name, data, types, record, keys):
     keys = list(keys)
     # Prepare empty list for data
     data_to_write = []
-    # Tranform data and append to list
+    # Transform data and append to list
     for line in data:
         to_write = {}
         for i in range(len(line)):
