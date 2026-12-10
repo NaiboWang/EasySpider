@@ -8,7 +8,7 @@ A **completely free (including for commercial use and secondary development)** v
 
 ## 下载易采集/Download EasySpider
 
-进入 [Releases Page](https://github.com/NaiboWang/EasySpider/releases) 下载最新版本。如果下载速度慢，可以考虑中国境内下载地址：[中国境内下载地址](https://www.easyspider.cn/download.html)。
+进入 [Releases Page](https://github.com/NaiboWang/EasySpider/releases)下载最新版本。如果下载速度慢，可以考虑中国境内下载地址：[中国境内下载地址](https://www.easyspider.cn/download.html)。
 
 Refer to the [Releases Page](https://github.com/NaiboWang/EasySpider/releases) to download the latest version of EasySpider.
 
@@ -16,7 +16,7 @@ Refer to the [Releases Page](https://github.com/NaiboWang/EasySpider/releases) t
 
 ### 示例1/Example 1
 
-（右键）选中一个大商品块 -> 软件自动检测到同类型商品块 -> 点击“选中全部”选项 -> 点击“选中子元素”选项 -> 点击“采集数据”选项，即可采集到所有商品的所有信息，并分成不同字段保存。
+（右键）选中一个大商品块 ->软件自动检测到同类型商品块 ->点击“选中全部”选项 ->点击“选中子元素”选项 ->点击“采集数据”选项，即可采集到所有商品的所有信息，并分成不同字段保存。
 
 (Right click) Select a large product block -> The software will automatically detect similar blocks -> Click the 'Select All' option -> Click the 'Select Child Elements' option -> Click the 'Collect Data' option, you can collect the information of all products, and will be saved by sub-field.
 
@@ -24,7 +24,7 @@ Refer to the [Releases Page](https://github.com/NaiboWang/EasySpider/releases) t
 
 ### 示例2/Example 2
 
-（右键）选中一个商品标题，同类型标题会被自动匹配，点击“选中全部”选项 -> 点击“采集数据”选项，即可采集到所有商品的标题信息。
+（右键）选中一个商品标题，同类型标题会被自动匹配，点击“选中全部”选项 ->点击“采集数据”选项，即可采集到所有商品的标题信息。
 
 同时，选中全部后如果选择“循环点击每个元素”选项，即可自动打开每个商品的详情页，然后可以再继续设置采集详情页的信息。
 
@@ -37,7 +37,7 @@ At the same time, if you select the 'Loop-click every element' option after sele
 ## 赞助者/Sponsors
 
 <a target="_blank" href="https://get.brightdata.com/naibowang"><img src="media/BrightData.png" width=850></img></a>
-[Bright Data（亮数据）](https://get.brightdata.com/naibowang)作为全球领先的代理网络，覆盖全球1.5亿+IP，提供真实住宅IP及采集API，支持大规模稳定采集互联网公开数据，成功率经过实战验证。如需高性价比代理服务，可点击上方图片注册并联系中文客服；目前有“首充多少送多少”、动态IP 5折的优惠活动。Bright Data 也可配合EasySpider等工具进行数据采集。
+[Bright Data（亮数据）](https://get.brightdata.com/naibowang)作为全球领先的代理网络，覆盖全球1.5亿+IP，提供真实住宅IP及采集API，支持大规模稳定采集互联网公开数据，成功率经过实战验证。如需高性价比代理服务，可点击上方图片注册并联系中文客服；目前有“首充多少送多少”、动态IP 5折的优惠活动。Bright Data也可配合EasySpider等工具进行数据采集。
 
 <a target="_blank" href="https://get.brightdata.com/enbd"><img src="media/BrightData_EN.png" width=850></img></a>
 [Bright Data](https://get.brightdata.com/enbd) is a leading proxy network with 150M+ IPs worldwide, offering real residential Ips and web unlocker to help you collect public web data at scale with proven, high success rates. For cost-effective proxy access, click the banner above to sign up and reach our Chinese support team—there’s currently a promo that matches your first deposit.
@@ -53,9 +53,9 @@ Click [here](https://www.capsolver.com/blog/web-scraping/easyspider-capsolver) t
 
 <a target="_blank" href="https://www.thordata.com/?ls=des&lk=des"><img src="media/Thordata.jpg" width=850></img></a>
 
-**Thordata：让 EasySpider 更容易选对代理**
+**Thordata：让EasySpider更容易选对代理**
 
-[Thordata](https://www.thordata.com/?ls=des&lk=des)让 EasySpider 更容易选对代理：批量采集时，使用**旋转住宅代理**自动更换 IP；需要连续浏览、登录或保持任务状态时，切换到**粘性会话**。Thordata 支持国家、城市和 ASN 定向，注册后生成 HTTP(S) 代理连接，复制到 EasySpider 即可使用。适用于商品采集、价格监控、公开网页数据收集和浏览器自动化。EasySpider 用户专享：注册领取试用流量，使用优惠码 **TDSPIDER10** 享 9 折。
+[Thordata](https://www.thordata.com/?ls=des&lk=des)让EasySpider更容易选对代理：批量采集时，使用**旋转住宅代理**自动更换IP；需要连续浏览、登录或保持任务状态时，切换到**粘性会话**。Thordata支持国家、城市和ASN定向，注册后生成HTTP(S)代理连接，复制到EasySpider即可使用。适用于商品采集、价格监控、公开网页数据收集和浏览器自动化。EasySpider用户专享：注册领取试用流量，使用优惠码**TDSPIDER10**享9折。
 
 <a target="_blank" href="https://www.thordata.com/?ls=des&lk=des"><img src="media/Thordata_EN.jpg" width=850></img></a>
 
@@ -65,7 +65,7 @@ Click [here](https://www.capsolver.com/blog/web-scraping/easyspider-capsolver) t
 
 <a target="_blank" href="https://byteful.com/proxy-service/residential-proxies?utm_source=github&utm_medium=github-sponsor&utm_campaign=easyspider_github_sponsorship"><img src="media/Byteful.svg" width=850></img></a>
 
-[Byteful](https://byteful.com/proxy-service/residential-proxies?utm_source=github&utm_medium=github-sponsor&utm_campaign=easyspider_github_sponsorship)是一家总部位于英国的网络数据基础设施平台，提供合规采集的住宅代理、移动代理、静态住宅代理（ISP）和数据中心代理，以及面向网页抓取、数据采集和 AI 驱动自动化的 API 优先工具，每月处理数百亿次请求。结账时使用专属优惠码 **EASYSPIDER10**，即可享 9 折优惠，轻松接入我们合规采集的代理网络。该优惠码仅适用于住宅代理流量。
+[Byteful](https://byteful.com/proxy-service/residential-proxies?utm_source=github&utm_medium=github-sponsor&utm_campaign=easyspider_github_sponsorship)是一家总部位于英国的网络数据基础设施平台，提供合规采集的住宅代理、移动代理、静态住宅代理（ISP）和数据中心代理，以及面向网页抓取、数据采集和AI驱动自动化的API优先工具，每月处理数百亿次请求。结账时使用专属优惠码**EASYSPIDER10**，即可享9折优惠，轻松接入我们合规采集的代理网络。该优惠码仅适用于住宅代理流量。
 
 <a target="_blank" href="https://byteful.com/proxy-service/residential-proxies?utm_source=github&utm_medium=github-sponsor&utm_campaign=easyspider_github_sponsorship"><img src="media/Byteful_EN.svg" width=850></img></a>
 
@@ -75,7 +75,7 @@ Click [here](https://www.capsolver.com/blog/web-scraping/easyspider-capsolver) t
 
 **PuraRoute：稳定实惠的住宅代理，助力高效网页采集**
 
-[PuraRoute](https://puraroute.com/?utm_source=easyspider)提供稳定、实惠的住宅代理服务，适用于网页采集、批量数据收集及自动化任务。住宅 IP 覆盖全球 195+ 个国家和地区，支持灵活的 IP 轮换、精准地区定位及 HTTP(S)/SOCKS5 协议，轻松满足跨地区数据采集和大规模爬虫任务的需求。动态住宅代理低至 $1.19/GB（100GB 套餐）。使用专属优惠码 **EASYSPIDER10**，还可额外享受 9 折优惠，进一步降低数据采集成本！
+[PuraRoute](https://puraroute.com/?utm_source=easyspider)提供稳定、实惠的住宅代理服务，适用于网页采集、批量数据收集及自动化任务。住宅IP覆盖全球195+个国家和地区，支持灵活的IP轮换、精准地区定位及HTTP(S)/SOCKS5协议，轻松满足跨地区数据采集和大规模爬虫任务的需求。动态住宅代理低至$1.19/GB（100GB套餐）。使用专属优惠码**EASYSPIDER10**，还可额外享受9折优惠，进一步降低数据采集成本！
 
 <a target="_blank" href="https://puraroute.com/?utm_source=easyspider"><img src="media/PuraRoute_EN.jpg" width=850></img></a>
 
@@ -85,9 +85,9 @@ Click [here](https://www.capsolver.com/blog/web-scraping/easyspider-capsolver) t
 
 <a target="_blank" href="https://www.tankproxy.com/?channel=easyspiders"><img src="media/TankProxy.png" width=850></img></a>
 
-**坦克代理 TankProxy**
+**坦克代理TankProxy**
 
-[坦克代理](https://www.tankproxy.com/?channel=easyspiders)为 EasySpider 用户提供 1G 免费试用住宅代理 IP，覆盖全球 200+ 国家和地区，支持个人/企业定制。住宅代理低至 $0.15/GB。我们没有过多的介绍，您的需求，联系客服，我们都能满足。
+[坦克代理](https://www.tankproxy.com/?channel=easyspiders)为EasySpider用户提供1G免费试用住宅代理IP，覆盖全球200+国家和地区，支持个人/企业定制。住宅代理低至$0.15/GB。我们没有过多的介绍，您的需求，联系客服，我们都能满足。
 
 **TankProxy**
 
@@ -195,14 +195,14 @@ EasySpider complies with the AGPL-3.0 agreement. **Any individual or enterprise 
 
 ### 1. Copyleft（传染性） / Copyleft (Viral Clause)
 - **衍生作品 / Derivative Works**  
-  - 任何基于 AGPL 代码的修改或衍生作品，必须**以相同许可证（AGPL-3.0）发布**。  
+  - 任何基于AGPL代码的修改或衍生作品，必须**以相同许可证（AGPL-3.0）发布**。  
   - Any modifications or derivative works based on AGPL code must be **licensed under AGPL-3.0**.  
 - **联动范围 / Scope of Copyleft**  
-  - 若 AGPL 代码与其他代码结合（如静态链接、紧密集成），整个作品需遵守 AGPL。  
+  - 若AGPL代码与其他代码结合（如静态链接、紧密集成），整个作品需遵守AGPL。  
   - If AGPL code is combined with other code (e.g., static linking), the entire work must comply with AGPL.  
 
 ### 2. 网络使用条款 / Network Use Clause
-- **SaaS 触发开源义务 / SaaS Trigger**  
+- **SaaS触发开源义务 / SaaS Trigger**  
   - 若软件以服务形式提供（如网站、API），必须向所有用户公开**完整对应源代码**（包括修改后的代码）。  
   - If the software is provided as a service (e.g., website, API), the **full corresponding source code** (including modifications) must be made available to all users.  
 - **用户权利 / User Rights**  
@@ -318,7 +318,7 @@ Refer to [Compilation Instructions](ElectronJS/README.md).
 ![pic](media/Picture17.png)
 
 
-#### 58 同城房源信息采集服务部分采集结果展示
+#### 58同城房源信息采集服务部分采集结果展示
 ![pic](media/Picture18.png)
 
 
