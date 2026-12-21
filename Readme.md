@@ -51,17 +51,17 @@ Get your extra 6% extra credit using EasySpider’s bonus code: **ESN**.
 
 Click [here](https://www.capsolver.com/blog/web-scraping/easyspider-capsolver) to see how to solve captcha in EasySpider with CapSolver integration.
 
-<a target="_blank" href="https://www.thordata.com/?ls=des&lk=des"><img src="media/Thordata.jpg" width=850></img></a>
+<a target="_blank" href="https://everyinfra.com/app?ref=easyspider"><img src="media/EveryInfra.jpg" width=850></img></a>
 
-**Thordata：让EasySpider更容易选对代理**
+**EveryInfra万有引擎：免维护云端结构化数据API与托管MCP**
 
-[Thordata](https://www.thordata.com/?ls=des&lk=des)让EasySpider更容易选对代理：批量采集时，使用**旋转住宅代理**自动更换IP；需要连续浏览、登录或保持任务状态时，切换到**粘性会话**。Thordata支持国家、城市和ASN定向，注册后生成HTTP(S)代理连接，复制到EasySpider即可使用。适用于商品采集、价格监控、公开网页数据收集和浏览器自动化。EasySpider用户专享：注册领取试用流量，使用优惠码**TDSPIDER10**享9折。
+[EveryInfra](https://everyinfra.com/app?ref=easyspider)提供免维护云端结构化数据API与托管MCP。如果本地浏览器采集遇到封号、页面改版或高并发瓶颈，可以直接用它一键获取结构化JSON数据。单把Key覆盖小红书、抖音、TikTok、YouTube、X/Twitter、Instagram、Google Maps、Amazon等138个主流平台、1142个接口与17个AI搜索工具，无缝接入Python、n8n、Dify与Claude Code等AI Agent工作流。纯美元按量计费低至$0.56/千次，$0月费无绑定，支持单Key消费上限保护，注册即用（[查看中文接口文档](https://everyinfra.com/docs?ref=easyspider)）。
 
-<a target="_blank" href="https://www.thordata.com/?ls=des&lk=des"><img src="media/Thordata_EN.jpg" width=850></img></a>
+<a target="_blank" href="https://everyinfra.com/app?ref=easyspider"><img src="media/EveryInfra_EN.jpg" width=850></img></a>
 
-**Thordata: Choose the Right Proxy for EasySpider**
+**EveryInfra: Zero-Maintenance Cloud Data API & Hosted MCP**
 
-[Thordata](https://www.thordata.com/?ls=des&lk=des): choose the right proxy for EasySpider. Use **rotating residential proxies** for batch collection and repeated requests. Switch to a **sticky session** when a task needs the same IP while browsing, logging in, or keeping state. Thordata supports country, city, and ASN targeting — generate an HTTP(S) connection after signup and paste it into EasySpider. Useful for product collection, price monitoring, public web data research, and browser automation. **EasySpider users:** get trial traffic after signup and **10% off with code TDSPIDER10**.
+[EveryInfra](https://everyinfra.com/app?ref=easyspider) provides clean structured JSON in one call when local browser scraping hits anti-bot blocks, broken selectors, or concurrency limits. One API key covers 138 platforms, 1,142 endpoints, and 17 AI search tools (TikTok, YouTube, X/Twitter, Instagram, Xiaohongshu, Douyin, Google Maps, Amazon, LinkedIn, and more), ready for Python, n8n, and AI Agents via Hosted MCP. Transparent pay-as-you-go USD starting at $0.56/1K calls with $0/mo floor and per-key spend caps ([API Docs](https://everyinfra.com/en/docs?ref=easyspider)).
 
 <a target="_blank" href="https://byteful.com/proxy-service/residential-proxies?utm_source=github&utm_medium=github-sponsor&utm_campaign=easyspider_github_sponsorship"><img src="media/Byteful.svg" width=850></img></a>
 
