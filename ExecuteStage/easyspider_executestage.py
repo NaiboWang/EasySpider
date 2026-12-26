@@ -479,16 +479,17 @@ class BrowserThread(Thread):
                 file_name = "Data/Task_" + \
                             str(self.id) + "/" + self.saveName + \
                             '.' + self.outputFormat
+                # Read the values back as saved; by default pandas turns "007" into 7, "NA" into an empty cell and JSON dates into timestamps.
                 if self.outputFormat == "csv" or self.outputFormat == "txt":
-                    df = pd.read_csv(file_name)
+                    df = pd.read_csv(file_name, dtype=str, keep_default_na=False, encoding='utf-8-sig')
                     df.drop_duplicates(inplace=True)
-                    df.to_csv(file_name, index=False)
+                    df.to_csv(file_name, index=False, encoding='utf-8-sig')
                 elif self.outputFormat == "xlsx":
-                    df = pd.read_excel(file_name)
+                    df = pd.read_excel(file_name, dtype=object, keep_default_na=False)
                     df.drop_duplicates(inplace=True)
                     df.to_excel(file_name, index=False)
                 elif self.outputFormat == "json":
-                    df = pd.read_json(file_name)
+                    df = pd.read_json(file_name, dtype=False, convert_dates=False)
                     df.drop_duplicates(inplace=True)
                     df.to_json(file_name, orient="records", force_ascii=False)
             elif self.outputFormat == "mysql":
