@@ -697,6 +697,14 @@ class Time:
         print("Time used for", self.type, ":", at - self.t, "ms")
 
 
+def quote_mysql_column(name):
+    # 字段名可能包含空格、括号或MySQL保留字，需要用反引号括起来|Field names may contain spaces, symbols or reserved words
+    name = str(name).strip(" \t\r\n\v\f")  # MySQL不允许列名以空格结尾|MySQL rejects names ending in a space
+    if re.fullmatch(r"`(?:[^`]|``)+`", name):  # 用户已手动添加反引号|already quoted by the user
+        return name
+    return "`" + name.replace("`", "``") + "`"
+
+
 class myMySQL:
     def __init__(self, config_file="mysql_config.json"):
         # 读取配置文件
@@ -754,7 +762,7 @@ class myMySQL:
             except:
                 item["recordASField"] = True
             if item["recordASField"]:
-                name = item['name']
+                name = quote_mysql_column(item['name'])
                 if item['type'] == 'int':
                     sql += f"{name} INT, "
                 elif item['type'] == 'double':
@@ -836,7 +844,9 @@ class myMySQL:
                 if record[i]:
                     to_write.append(line[i])
             # 构造插入数据的 SQL 语句, IGNORE表示如果主键重复则忽略
-            sql = f'INSERT IGNORE INTO {self.table_name} {self.field_sql} VALUES ('
+            # 传参时pymysql会对SQL做%格式化，因此列名中的%需要转义|escape % for PyMySQL's parameter formatting
+            field_sql = self.field_sql.replace("%", "%%")
+            sql = f'INSERT IGNORE INTO {self.table_name} {field_sql} VALUES ('
             for _ in to_write:
                 sql += "%s, "
             # 移除最后的逗号并添加闭合的括号
@@ -869,7 +879,7 @@ class myMySQL:
     def remove_duplicate_data(self):
         self.cursor = self.conn.cursor()
         # 删除重复数据
-        fields = self.field_sql.replace("(", "").replace(")", "")
+        fields = self.field_sql[1:-1]  # 去掉最外层括号|drop the outer parentheses only
         sql = f"CREATE TABLE {self.table_name}_temp AS " + \
         f"SELECT MIN(_id) AS _id, " + fields + \
         f" FROM {self.table_name} GROUP BY " + fields + ";"
