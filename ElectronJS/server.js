@@ -12,6 +12,7 @@ const cors = require("cors");
 const { param } = require("express/lib/router");
 const http_request = require('http'); // 用于发送请求
 const { generateKey } = require("crypto");
+const { defaultDataDir, resolveDataDir } = require("./data_dir.js");
 
 function travel(dir, callback) {
   fs.readdirSync(dir).forEach((file) => {
@@ -32,15 +33,29 @@ function compare(p) {
   };
 }
 
+function getDefaultDataDir() {
+  return defaultDataDir({
+    isPackaged: app.isPackaged,
+    platform: process.platform,
+    resourcesPath: process.resourcesPath,
+    dirname: __dirname,
+    userDataDir: app.getPath("userData"),
+  });
+}
+let dataDir = null;
+// Returns the directory that holds config.json, tasks/ and execution_instances/.
+// The first call also creates that layout (and the default config.json). If the
+// install/portable directory cannot be written (for example an install under
+// Program Files), resolveDataDir() falls back to Electron's userData directory
+// instead of crashing at startup (#718).
 function getDir() {
-  // On macOS, never use the packaged app's __dirname for mutable data.
-  // Gatekeeper may launch the app through App Translocation, where that path
-  // points into a temporary private directory.  Electron's userData path is
-  // stable across normal launches and security approval flows.  Preserve the
-  // historical portable-root behaviour on Windows and Linux.
-  if (app.isPackaged && process.platform === "darwin") return app.getPath("userData");
-  if (app.isPackaged) return path.resolve(process.resourcesPath, "../..");
-  return __dirname;
+  if (dataDir === null) {
+    dataDir = resolveDataDir({
+      defaultDir: getDefaultDataDir(),
+      fallbackDir: app.getPath("userData"),
+    });
+  }
+  return dataDir;
 }
 function getEasySpiderLocation() {
   if (app.isPackaged) {
@@ -51,31 +66,6 @@ function getEasySpiderLocation() {
   }
   return __dirname;
 }
-if (!fs.existsSync(path.join(getDir(), "tasks"))) {
-  fs.mkdirSync(path.join(getDir(), "tasks"));
-}
-if (!fs.existsSync(path.join(getDir(), "execution_instances"))) {
-  fs.mkdirSync(path.join(getDir(), "execution_instances"));
-}
-if (!fs.existsSync(path.join(getDir(), "config.json"))) {
-  // Generate config.json
-  fs.writeFileSync(
-    path.join(getDir(), "config.json"),
-    JSON.stringify({
-      webserver_address: "http://localhost",
-      webserver_port: 8074,
-      user_data_folder: "./user_data",
-      debug: false,
-      lang: "-",
-      copyright: 0,
-      sys_arch: require("os").arch(),
-      mysql_config_path: "./mysql_config.json",
-      absolute_user_data_folder:
-        "D:\\Document\\Projects\\EasySpider\\ElectronJS\\user_data",
-    })
-  );
-}
-
 let child_processes = {};
 let child_logs = {};
 
